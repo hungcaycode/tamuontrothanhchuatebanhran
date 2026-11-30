@@ -1,0 +1,2600 @@
+fileFormatVersion: 2
+guid: 44a8cffef8b94624aa4b0b552e5dd8f5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 450041565879052715
+    second: caynho_0
+  - first:
+      213: -1169462105947921424
+    second: caynho_1
+  - first:
+      213: -7254610559373254303
+    second: caynho_2
+  - first:
+      213: -2968767961204148955
+    second: caynho_3
+  - first:
+      213: 5874798168182852093
+    second: caynho_4
+  - first:
+      213: -5615844504259604873
+    second: caynho_5
+  - first:
+      213: 5739309901002183819
+    second: caynho_6
+  - first:
+      213: 8394664481359506062
+    second: caynho_7
+  - first:
+      213: 1370276470503149165
+    second: caynho_8
+  - first:
+      213: 7689719151954644275
+    second: caynho_9
+  - first:
+      213: 6191249510180966852
+    second: caynho_10
+  - first:
+      213: 6450443630847566721
+    second: caynho_11
+  - first:
+      213: 4566012729677936534
+    second: caynho_12
+  - first:
+      213: -2363173786498012469
+    second: caynho_13
+  - first:
+      213: 5365491042014516244
+    second: caynho_14
+  - first:
+      213: -4593813806217904716
+    second: caynho_15
+  - first:
+      213: 6296248839580156472
+    second: caynho_16
+  - first:
+      213: -2206830868931778957
+    second: caynho_17
+  - first:
+      213: -2550673039758146548
+    second: caynho_18
+  - first:
+      213: -3478757563235063073
+    second: caynho_19
+  - first:
+      213: 3081390838570373993
+    second: caynho_20
+  - first:
+      213: 6568821762497083806
+    second: caynho_21
+  - first:
+      213: -2680137255866665031
+    second: caynho_22
+  - first:
+      213: 421998185043473942
+    second: caynho_23
+  - first:
+      213: -2325755754324688039
+    second: caynho_24
+  - first:
+      213: -8975354206269393649
+    second: caynho_25
+  - first:
+      213: 3862987250668206737
+    second: caynho_26
+  - first:
+      213: -6404415738131395427
+    second: caynho_27
+  - first:
+      213: -5034063872785266213
+    second: caynho_28
+  - first:
+      213: 1599896516477142873
+    second: caynho_29
+  - first:
+      213: -4324560351263254127
+    second: caynho_30
+  - first:
+      213: 4341072425991095302
+    second: caynho_31
+  - first:
+      213: 7000593499774379087
+    second: caynho_32
+  - first:
+      213: 5907334565828185933
+    second: caynho_33
+  - first:
+      213: -4460459717701631278
+    second: caynho_34
+  - first:
+      213: 2846006530573332322
+    second: caynho_35
+  - first:
+      213: 1117982519640897102
+    second: caynho_36
+  - first:
+      213: -5595124886467639163
+    second: caynho_37
+  - first:
+      213: 5939261543084868579
+    second: caynho_38
+  - first:
+      213: 2879221440323394668
+    second: caynho_39
+  - first:
+      213: -7277070602326368326
+    second: caynho_40
+  - first:
+      213: 8934245184113948392
+    second: caynho_41
+  - first:
+      213: -6661564661517031675
+    second: caynho_42
+  - first:
+      213: -7850885995499504720
+    second: caynho_43
+  - first:
+      213: -5343527579118171978
+    second: caynho_44
+  - first:
+      213: -6661220463602279480
+    second: caynho_45
+  - first:
+      213: -8050047169360538480
+    second: caynho_46
+  - first:
+      213: -7556966538564176099
+    second: caynho_47
+  - first:
+      213: -4288304580424140410
+    second: caynho_48
+  - first:
+      213: -4604543131981671748
+    second: caynho_49
+  - first:
+      213: -2327055839597667523
+    second: caynho_50
+  - first:
+      213: -5909306269572499167
+    second: caynho_51
+  - first:
+      213: -2357082823230705242
+    second: caynho_52
+  - first:
+      213: 6088892425925021112
+    second: caynho_53
+  - first:
+      213: 2963899167152235935
+    second: caynho_54
+  - first:
+      213: 5247224787608521719
+    second: caynho_55
+  - first:
+      213: 434827995748342905
+    second: caynho_56
+  - first:
+      213: -3244345556536999463
+    second: caynho_57
+  - first:
+      213: -5892972862739488987
+    second: caynho_58
+  - first:
+      213: -638696770500063680
+    second: caynho_59
+  - first:
+      213: 4795155593053472966
+    second: caynho_60
+  - first:
+      213: 1830163057950373499
+    second: caynho_61
+  - first:
+      213: 2644611478536712203
+    second: caynho_62
+  - first:
+      213: -7323452830253042200
+    second: caynho_63
+  - first:
+      213: -5551433173889650769
+    second: caynho_64
+  - first:
+      213: 2107144180891507843
+    second: caynho_65
+  - first:
+      213: -1934061637746506810
+    second: caynho_66
+  - first:
+      213: 1197850043890556364
+    second: caynho_67
+  - first:
+      213: -2308884323839658017
+    second: caynho_68
+  - first:
+      213: -8853457691124513367
+    second: caynho_69
+  - first:
+      213: -7759263659631776371
+    second: caynho_70
+  - first:
+      213: -1983272494153471831
+    second: caynho_71
+  - first:
+      213: 2463135074871625579
+    second: caynho_72
+  - first:
+      213: 8757618328668996353
+    second: caynho_73
+  - first:
+      213: -7556912659236304509
+    second: caynho_74
+  - first:
+      213: 4246069607560850772
+    second: caynho_75
+  - first:
+      213: -3025566032724908188
+    second: caynho_76
+  - first:
+      213: 5551887790732444287
+    second: caynho_77
+  - first:
+      213: 9193631734471760777
+    second: caynho_78
+  - first:
+      213: -5538943054360577821
+    second: caynho_79
+  - first:
+      213: 7048548527939154999
+    second: caynho_80
+  - first:
+      213: 5329304354747510080
+    second: caynho_81
+  - first:
+      213: 365929745821558640
+    second: caynho_82
+  - first:
+      213: -2994417455960054968
+    second: caynho_83
+  - first:
+      213: -3856013837043661476
+    second: caynho_84
+  - first:
+      213: 4375328878682816923
+    second: caynho_85
+  - first:
+      213: 4761051765577919436
+    second: caynho_86
+  - first:
+      213: -7754942578446128883
+    second: caynho_87
+  - first:
+      213: 6142330439039466185
+    second: caynho_88
+  - first:
+      213: 1931362116234966901
+    second: caynho_89
+  - first:
+      213: -1437896378379737891
+    second: caynho_90
+  - first:
+      213: -8594261317776472765
+    second: caynho_91
+  - first:
+      213: 3175809684625882255
+    second: caynho_92
+  - first:
+      213: 7548211646007765672
+    second: caynho_93
+  - first:
+      213: -4703240262525007406
+    second: caynho_94
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 15
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: caynho_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 339
+        width: 27
+        height: 51
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9a1647b6ede3600800000000000000
+      internalID: 450041565879052715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_1
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 340
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f3a1b4296c35cfe0800000000000000
+      internalID: -1169462105947921424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_2
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 339
+        width: 25
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16162c00222725b90800000000000000
+      internalID: -7254610559373254303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_3
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 339
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525bddbb441dcc6d0800000000000000
+      internalID: -2968767961204148955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_4
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 339
+        width: 22
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df987a5dec9778150800000000000000
+      internalID: 5874798168182852093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_5
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 339
+        width: 28
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ec6c96d238012b0800000000000000
+      internalID: -5615844504259604873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_6
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 339
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b841e1162ff16af40800000000000000
+      internalID: 5739309901002183819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_7
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 349
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8aa5047ed6df7470800000000000000
+      internalID: 8394664481359506062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_8
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 350
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e8a6c9033340310800000000000000
+      internalID: 1370276470503149165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_9
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 350
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d46caa3de57ba60800000000000000
+      internalID: 7689719151954644275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_10
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 347
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c1d52a70acbbe550800000000000000
+      internalID: 6191249510180966852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_11
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 299
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183a95c6e44948950800000000000000
+      internalID: 6450443630847566721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_12
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 299
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6977d58c26cbd5f30800000000000000
+      internalID: 4566012729677936534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_13
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 299
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca654936f1543fd0800000000000000
+      internalID: -2363173786498012469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_14
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 299
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 414d0d4dcad067a40800000000000000
+      internalID: 5365491042014516244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_15
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 299
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bdb81caeae7f30c0800000000000000
+      internalID: -4593813806217904716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_16
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 298
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83204ace5f4c06750800000000000000
+      internalID: 6296248839580156472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_17
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 299
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37664f95403cf51e0800000000000000
+      internalID: -2206830868931778957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_18
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 299
+        width: 27
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04cc0762603a9cd0800000000000000
+      internalID: -2550673039758146548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_19
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 299
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdaabaf6d68f8bfc0800000000000000
+      internalID: -3478757563235063073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_20
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 299
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963512b44ac43ca20800000000000000
+      internalID: 3081390838570373993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_21
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 298
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e997e720794292b50800000000000000
+      internalID: 6568821762497083806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_22
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 299
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7f6c2ad5d3ecad0800000000000000
+      internalID: -2680137255866665031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_23
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 298
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 616306b0d1d3bd500800000000000000
+      internalID: 421998185043473942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_24
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 259
+        width: 94
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 953082db67149bfd0800000000000000
+      internalID: -2325755754324688039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_25
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 259
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05310227e2217380800000000000000
+      internalID: -8975354206269393649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_26
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 279
+        width: 31
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19af0ffff661c9530800000000000000
+      internalID: 3862987250668206737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_27
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 259
+        width: 36
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9cc1c671d1fe17a0800000000000000
+      internalID: -6404415738131395427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_28
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 260
+        width: 30
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd9c10e4499632ab0800000000000000
+      internalID: -5034063872785266213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_29
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 261
+        width: 34
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9574106b769f33610800000000000000
+      internalID: 1599896516477142873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_30
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 261
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1991735e5431cf3c0800000000000000
+      internalID: -4324560351263254127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_31
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 261
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60441771f569e3c30800000000000000
+      internalID: 4341072425991095302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_32
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 264
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f44e5f282ba172160800000000000000
+      internalID: 7000593499774379087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_33
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 264
+        width: 32
+        height: 21
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4f439d3d711bf150800000000000000
+      internalID: 5907334565828185933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_34
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 259
+        width: 28
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2847fe4834912c0800000000000000
+      internalID: -4460459717701631278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_35
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 192
+        width: 27
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26fe34b5cdb0f7720800000000000000
+      internalID: 2846006530573332322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_36
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 192
+        width: 36
+        height: 57
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46ba44ad2fd38f00800000000000000
+      internalID: 1117982519640897102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_37
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 192
+        width: 37
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588062c5f8f1a52b0800000000000000
+      internalID: -5595124886467639163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_38
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 192
+        width: 34
+        height: 61
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e346b7e7ee7c6250800000000000000
+      internalID: 5939261543084868579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_39
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 223
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6c1a2c25ac05f720800000000000000
+      internalID: 2879221440323394668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_40
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 223
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf16eeb7d6a20b90800000000000000
+      internalID: -7277070602326368326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_41
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 192
+        width: 33
+        height: 63
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e63b57c8a0dcfb70800000000000000
+      internalID: 8934245184113948392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_42
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 223
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5076bfd1c3e5d83a0800000000000000
+      internalID: -6661564661517031675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_43
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 223
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bbb92a68cc0c0390800000000000000
+      internalID: -7850885995499504720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_44
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 223
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8882f5af9f7d5b0800000000000000
+      internalID: -5343527579118171978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_45
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 223
+        width: 32
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cb5c60f7479e83a0800000000000000
+      internalID: -6661220463602279480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_46
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 193
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094502d10cc784090800000000000000
+      internalID: -8050047169360538480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_47
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 192
+        width: 26
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d177e51c8f2402790800000000000000
+      internalID: -7556966538564176099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_48
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 158
+        width: 21
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689732b54b1ec74c0800000000000000
+      internalID: -4288304580424140410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_49
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 158
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb29449da606910c0800000000000000
+      internalID: -4604543131981671748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_50
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 158
+        width: 32
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3b584c0b03a4bfd0800000000000000
+      internalID: -2327055839597667523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_51
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 158
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1297425b14dedfda0800000000000000
+      internalID: -5909306269572499167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_52
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 158
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1b82f19a5f94fd0800000000000000
+      internalID: -2357082823230705242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_53
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 158
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bdc3daa667108450800000000000000
+      internalID: 6088892425925021112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_54
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 158
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f956f20d692e12920800000000000000
+      internalID: 2963899167152235935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_55
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 159
+        width: 33
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbc702b423e1d840800000000000000
+      internalID: 5247224787608521719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_56
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 163
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c99f022c1d80600800000000000000
+      internalID: 434827995748342905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_57
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 163
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d1cef5d7e4c9f2d0800000000000000
+      internalID: -3244345556536999463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_58
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 163
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52f55655764f73ea0800000000000000
+      internalID: -5892972862739488987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_59
+      rect:
+        serializedVersion: 2
+        x: 332
+        y: 161
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04e8723dba4e227f0800000000000000
+      internalID: -638696770500063680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_60
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 105
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c80ea62b90db8240800000000000000
+      internalID: 4795155593053472966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_61
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 104
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b76bc26ca9b066910800000000000000
+      internalID: 1830163057950373499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_62
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 106
+        width: 32
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b00f913c02c83b420800000000000000
+      internalID: 2644611478536712203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_63
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 106
+        width: 30
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e53073c37edd5a90800000000000000
+      internalID: -7323452830253042200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_64
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 108
+        width: 39
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafecfbe0f855f2b0800000000000000
+      internalID: -5551433173889650769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_65
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 108
+        width: 33
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38cd198e7741e3d10800000000000000
+      internalID: 2107144180891507843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_66
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 116
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3c8640035d825e0800000000000000
+      internalID: -1934061637746506810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_67
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 116
+        width: 34
+        height: 39
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd5848b44e9f9010800000000000000
+      internalID: 1197850043890556364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_68
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 117
+        width: 65
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd7b112c0f135ffd0800000000000000
+      internalID: -2308884323839658017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_69
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 117
+        width: 64
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a5c2963323322580800000000000000
+      internalID: -8853457691124513367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_70
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 48
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8dec09dfce815490800000000000000
+      internalID: -7759263659631776371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_71
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 48
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a8ed25ac200a74e0800000000000000
+      internalID: -1983272494153471831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_72
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 48
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b674783ec40de2220800000000000000
+      internalID: 2463135074871625579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_73
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 43
+        width: 31
+        height: 49
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10304c6587f498970800000000000000
+      internalID: 8757618328668996353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_74
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 77
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 389419389f3702790800000000000000
+      internalID: -7556912659236304509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_75
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 77
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45d2f3abfc11dea30800000000000000
+      internalID: 4246069607560850772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_76
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 77
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 467a1fe29b70306d0800000000000000
+      internalID: -3025566032724908188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_77
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 82
+        width: 32
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f728f6fc7844c0d40800000000000000
+      internalID: 5551887790732444287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_78
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 78
+        width: 27
+        height: 30
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b92f04a57569f70800000000000000
+      internalID: 9193631734471760777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_79
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 78
+        width: 33
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e878bd73a8b123b0800000000000000
+      internalID: -5538943054360577821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_80
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 48
+        width: 33
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7347ae59a8971d160800000000000000
+      internalID: 7048548527939154999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_81
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 43
+        width: 30
+        height: 37
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04deaa4231e75f940800000000000000
+      internalID: 5329304354747510080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_82
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 42
+        width: 33
+        height: 29
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07761704a2b041500800000000000000
+      internalID: 365929745821558640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_83
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 43
+        width: 18
+        height: 23
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843a54c5031b176d0800000000000000
+      internalID: -2994417455960054968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_84
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 41
+        width: 33
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c55850268dfac7ac0800000000000000
+      internalID: -3856013837043661476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_85
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 41
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91c5650f6a48bc30800000000000000
+      internalID: 4375328878682816923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_86
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 5
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccba48c0b57a21240800000000000000
+      internalID: 4761051765577919436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_87
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 6
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09aa26ffc8e06490800000000000000
+      internalID: -7754942578446128883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_88
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 7
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca3408adf0fd3550800000000000000
+      internalID: 6142330439039466185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_89
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 7
+        width: 35
+        height: 33
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 577f4d6ac939dca10800000000000000
+      internalID: 1931362116234966901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_90
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 5
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4ead6bcd09b0ce0800000000000000
+      internalID: -1437896378379737891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_91
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 6
+        width: 27
+        height: 31
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3458d07addc0bb880800000000000000
+      internalID: -8594261317776472765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_92
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 6
+        width: 31
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8cfe5ef41eb21c20800000000000000
+      internalID: 3175809684625882255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_93
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 8
+        width: 28
+        height: 18
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8aa62c9ff72a0c860800000000000000
+      internalID: 7548211646007765672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: caynho_94
+      rect:
+        serializedVersion: 2
+        x: 340
+        y: 40
+        width: 54
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9c1ea66ebbabeb0800000000000000
+      internalID: -4703240262525007406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 01bde0b7561bbf94d8187dd32483aca2
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      caynho_0: 450041565879052715
+      caynho_1: -1169462105947921424
+      caynho_10: 6191249510180966852
+      caynho_11: 6450443630847566721
+      caynho_12: 4566012729677936534
+      caynho_13: -2363173786498012469
+      caynho_14: 5365491042014516244
+      caynho_15: -4593813806217904716
+      caynho_16: 6296248839580156472
+      caynho_17: -2206830868931778957
+      caynho_18: -2550673039758146548
+      caynho_19: -3478757563235063073
+      caynho_2: -7254610559373254303
+      caynho_20: 3081390838570373993
+      caynho_21: 6568821762497083806
+      caynho_22: -2680137255866665031
+      caynho_23: 421998185043473942
+      caynho_24: -2325755754324688039
+      caynho_25: -8975354206269393649
+      caynho_26: 3862987250668206737
+      caynho_27: -6404415738131395427
+      caynho_28: -5034063872785266213
+      caynho_29: 1599896516477142873
+      caynho_3: -2968767961204148955
+      caynho_30: -4324560351263254127
+      caynho_31: 4341072425991095302
+      caynho_32: 7000593499774379087
+      caynho_33: 5907334565828185933
+      caynho_34: -4460459717701631278
+      caynho_35: 2846006530573332322
+      caynho_36: 1117982519640897102
+      caynho_37: -5595124886467639163
+      caynho_38: 5939261543084868579
+      caynho_39: 2879221440323394668
+      caynho_4: 5874798168182852093
+      caynho_40: -7277070602326368326
+      caynho_41: 8934245184113948392
+      caynho_42: -6661564661517031675
+      caynho_43: -7850885995499504720
+      caynho_44: -5343527579118171978
+      caynho_45: -6661220463602279480
+      caynho_46: -8050047169360538480
+      caynho_47: -7556966538564176099
+      caynho_48: -4288304580424140410
+      caynho_49: -4604543131981671748
+      caynho_5: -5615844504259604873
+      caynho_50: -2327055839597667523
+      caynho_51: -5909306269572499167
+      caynho_52: -2357082823230705242
+      caynho_53: 6088892425925021112
+      caynho_54: 2963899167152235935
+      caynho_55: 5247224787608521719
+      caynho_56: 434827995748342905
+      caynho_57: -3244345556536999463
+      caynho_58: -5892972862739488987
+      caynho_59: -638696770500063680
+      caynho_6: 5739309901002183819
+      caynho_60: 4795155593053472966
+      caynho_61: 1830163057950373499
+      caynho_62: 2644611478536712203
+      caynho_63: -7323452830253042200
+      caynho_64: -5551433173889650769
+      caynho_65: 2107144180891507843
+      caynho_66: -1934061637746506810
+      caynho_67: 1197850043890556364
+      caynho_68: -2308884323839658017
+      caynho_69: -8853457691124513367
+      caynho_7: 8394664481359506062
+      caynho_70: -7759263659631776371
+      caynho_71: -1983272494153471831
+      caynho_72: 2463135074871625579
+      caynho_73: 8757618328668996353
+      caynho_74: -7556912659236304509
+      caynho_75: 4246069607560850772
+      caynho_76: -3025566032724908188
+      caynho_77: 5551887790732444287
+      caynho_78: 9193631734471760777
+      caynho_79: -5538943054360577821
+      caynho_8: 1370276470503149165
+      caynho_80: 7048548527939154999
+      caynho_81: 5329304354747510080
+      caynho_82: 365929745821558640
+      caynho_83: -2994417455960054968
+      caynho_84: -3856013837043661476
+      caynho_85: 4375328878682816923
+      caynho_86: 4761051765577919436
+      caynho_87: -7754942578446128883
+      caynho_88: 6142330439039466185
+      caynho_89: 1931362116234966901
+      caynho_9: 7689719151954644275
+      caynho_90: -1437896378379737891
+      caynho_91: -8594261317776472765
+      caynho_92: 3175809684625882255
+      caynho_93: 7548211646007765672
+      caynho_94: -4703240262525007406
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
